@@ -1,21 +1,21 @@
 {
- "key": "606ea63e",
+ "key": "5c45ef75",
  "stars": 25,
- "contributions": 353,
+ "contributions": 357,
  "repos": 18,
  "followers": 2,
  "languages": [
   [
-   "Java",
-   3570724
-  ],
-  [
    "Rust",
-   687380
+   779326
   ],
   [
    "Kotlin",
    646043
+  ],
+  [
+   "Java",
+   501574
   ],
   [
    "C",
@@ -104,7 +104,7 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 0,
     "day": 28,
     "today": false
    }
@@ -126,11 +126,15 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 6,
     "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
     "today": true
    },
-   null,
    null,
    null
   ]
@@ -289,7 +293,7 @@
   {
    "name": "FasdGram",
    "url": "https://github.com/Fasdeq13/FasdGram",
-   "text": "Some client for Telegram",
+   "text": "a simple fork of Exteragram with a few minor features",
    "fork": true,
    "stars": 0,
    "language": "Java",

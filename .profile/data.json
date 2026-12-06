@@ -1,9 +1,9 @@
 {
- "key": "973695b7",
- "stars": 25,
+ "key": "8017f977",
+ "stars": 26,
  "contributions": 357,
  "repos": 18,
- "followers": 2,
+ "followers": 3,
  "languages": [
   [
    "Rust",
@@ -133,7 +133,7 @@
    "url": "https://github.com/Fasdeq13/fasdeqOS",
    "text": "FasdeqOS is an open-source operating system designed to facilitate the transition from macOS to Linux.",
    "fork": false,
-   "stars": 7,
+   "stars": 8,
    "language": "QML",
    "topics": []
   },
@@ -189,7 +189,7 @@
    "url": "https://github.com/Fasdeq13/fasdeqOS",
    "text": "FasdeqOS is an open-source operating system designed to facilitate the transition from macOS to Linux.",
    "fork": false,
-   "stars": 7,
+   "stars": 8,
    "language": "QML",
    "topics": []
   },

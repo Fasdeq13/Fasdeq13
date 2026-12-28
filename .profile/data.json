@@ -1,13 +1,17 @@
 {
- "key": "c2c46717",
+ "key": "20ab16fc",
  "stars": 27,
  "contributions": 357,
  "repos": 17,
  "followers": 3,
  "languages": [
   [
+   "C",
+   1115812
+  ],
+  [
    "Rust",
-   779326
+   720283
   ],
   [
    "Kotlin",
@@ -18,20 +22,16 @@
    501574
   ],
   [
-   "QML",
-   123102
+   "Zig",
+   175652
+  ],
+  [
+   "Python",
+   150343
   ],
   [
    "HTML",
    119626
-  ],
-  [
-   "C++",
-   109323
-  ],
-  [
-   "Python",
-   75403
   ]
  ],
  "days": [
@@ -113,9 +113,13 @@
    {
     "c": 3,
     "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -134,7 +138,7 @@
    "text": "FasdeqOS is an open-source operating system designed to facilitate the transition from macOS to Linux.",
    "fork": false,
    "stars": 8,
-   "language": "QML",
+   "language": "C",
    "topics": []
   },
   {
@@ -190,7 +194,7 @@
    "text": "FasdeqOS is an open-source operating system designed to facilitate the transition from macOS to Linux.",
    "fork": false,
    "stars": 8,
-   "language": "QML",
+   "language": "C",
    "topics": []
   },
   {
@@ -298,7 +302,7 @@
    "text": "",
    "fork": false,
    "stars": 0,
-   "language": "Shell",
+   "language": null,
    "topics": []
   },
   {

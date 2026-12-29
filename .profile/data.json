@@ -1,6 +1,6 @@
 {
- "key": "20ab16fc",
- "stars": 27,
+ "key": "bc15f09b",
+ "stars": 26,
  "contributions": 357,
  "repos": 17,
  "followers": 3,
@@ -118,9 +118,13 @@
    {
     "c": 0,
     "day": 28,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 29,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -128,7 +132,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 13
  },
  "pins": [
@@ -137,7 +141,7 @@
    "url": "https://github.com/Fasdeq13/fasdeqOS",
    "text": "FasdeqOS is an open-source operating system designed to facilitate the transition from macOS to Linux.",
    "fork": false,
-   "stars": 8,
+   "stars": 7,
    "language": "C",
    "topics": []
   },
@@ -193,7 +197,7 @@
    "url": "https://github.com/Fasdeq13/fasdeqOS",
    "text": "FasdeqOS is an open-source operating system designed to facilitate the transition from macOS to Linux.",
    "fork": false,
-   "stars": 8,
+   "stars": 7,
    "language": "C",
    "topics": []
   },
